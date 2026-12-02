@@ -2,6 +2,20 @@
   "schema": "catalog_index.v1",
   "items": [
     {
+      "track_id": "cae306c82843",
+      "archive_dir": "archive/Recorded_Audio_7_cae306c82843",
+      "title": "Recorded Audio(7)",
+      "seed_id": "",
+      "tags": "",
+      "duration_s": 161.7,
+      "schema_version": "v2.1.0",
+      "key_mode": "D Dorian",
+      "bpm": "129.2 BPM",
+      "lufs": "-13.5 LUFS",
+      "space_profile": "Pure Mono",
+      "created_at": "2026-12-02T18:26:55Z"
+    },
+    {
       "track_id": "cf90f883c648",
       "archive_dir": "archive/Ggg1795984311098.wav_Remix_cf90f883c648",
       "title": "Ggg1795984311098.wav (Remix)",
